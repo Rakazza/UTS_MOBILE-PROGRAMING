@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "GoOrNo",
-    "slug": "GoOrNo",
+    "slug": "GoOrNo-v2",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -21,10 +21,23 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.rkz.gonoapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fedf3084-3f9a-48bc-a1c5-f1be0470e0e9"
+      }
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "notification": {
+      "icon": "./assets/icon.png",
+      "color": "#6366F1"
     }
   }
 }
